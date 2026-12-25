@@ -1,0 +1,6 @@
+{
+  "name": "Cova — Service & Studio Booking",
+  "description": "Responsive web, PWA, and mobile-ready booking platform with shared API, role-based access, sandbox payments, and live booking chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

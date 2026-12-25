@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Cova",
+    "slug": "cova-booking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F7F8FA"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cova.booking"
+    },
+    "android": {
+      "package": "com.cova.booking",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F5C52"
+      }
+    },
+    "extra": {
+      "apiBaseUrl": "http://localhost:3000"
+    }
+  }
+}

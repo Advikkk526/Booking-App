@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --cova-bg: #F7F8FA;
+  --cova-surface: #FFFFFF;
+  --cova-surface-muted: #EFF1F4;
+  --cova-border: #E4E7EC;
+  --cova-border-strong: #CFD5DF;
+  --cova-text: #111318;
+  --cova-text-secondary: #475060;
+  --cova-text-muted: #687385;
+  --cova-accent: #0F5C52;
+  --cova-accent-hover: #0B4941;
+  --cova-accent-soft: #E7F2F0;
+  --cova-success: #176B45;
+  --cova-success-soft: #E8F5EE;
+  --cova-warning: #9A5B13;
+  --cova-warning-soft: #FDF3E7;
+  --cova-danger: #B42318;
+  --cova-danger-soft: #FDECEB;
+}
+
+@layer base {
+  html {
+    background-color: var(--cova-bg);
+    color: var(--cova-text);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--cova-accent);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+}
